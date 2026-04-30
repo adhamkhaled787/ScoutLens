@@ -1,0 +1,10 @@
+soccerdata
+pandas
+numpy
+scikit-learn
+umap-learn
+plotly
+seaborn
+matplotlib
+dash
+jupyter

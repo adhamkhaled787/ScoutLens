@@ -1,0 +1,152 @@
+league,season,team,player,pos,age,nation,Playing Time_90s,Per 90 Minutes_Gls,Per 90 Minutes_Ast,Per 90 Minutes_G+A,Per 90 Minutes_G-PK,Standard_Sh/90,Standard_SoT/90,Performance_CrdY,Performance_CrdR,Performance_Fls,Performance_Fld,Performance_Int,Performance_TklW,Performance_Crs,Performance_Off
+ENG-Premier League,2526,Arsenal,Christian Nørgaard,MF,32-043,DEN,0.7,0.0,0.0,0.0,0.0,1.48,1.48,0,0,1,0,0,0,0,0
+ENG-Premier League,2526,Arsenal,Ethan Nwaneri,MF,19-032,ENG,1.9,0.0,0.0,0.0,0.0,3.16,0.0,0,0,2,0,0,0,2,0
+ENG-Premier League,2526,Arsenal,Gabriel Jesus,FW,29-019,BRA,3.6,0.55,0.0,0.55,0.55,4.12,2.74,2,0,6,1,1,0,0,5
+ENG-Premier League,2526,Arsenal,Kai Havertz,"MF,FW",26-315,GER,4.5,0.22,0.22,0.44,0.22,2.65,0.66,0,0,5,8,0,3,2,2
+ENG-Premier League,2526,Arsenal,Max Dowman,MF,16-112,ENG,0.9,1.08,0.0,1.08,1.08,5.42,1.08,0,0,1,5,0,2,6,0
+ENG-Premier League,2526,Arsenal,Myles Lewis-Skelly,DF,19-208,ENG,4.6,0.0,0.0,0.0,0.0,0.44,0.0,3,0,7,6,3,5,0,1
+ENG-Premier League,2526,Aston Villa,Alysson Edward,MF,19-352,BRA,0.5,0.0,0.0,0.0,0.0,1.84,0.0,0,0,0,1,1,0,2,0
+ENG-Premier League,2526,Aston Villa,Andrés García,DF,23-074,ESP,0.5,0.0,0.0,0.0,0.0,0.0,0.0,0,0,0,0,0,1,4,0
+ENG-Premier League,2526,Aston Villa,Bradley Burrowes,MF,18-049,ENG,0.2,0.0,0.0,0.0,0.0,0.0,0.0,0,0,0,1,0,0,3,0
+ENG-Premier League,2526,Aston Villa,George Hemmings,MF,19-049,ENG,0.3,0.0,0.0,0.0,0.0,3.33,0.0,0,0,1,0,0,0,0,0
+ENG-Premier League,2526,Aston Villa,Harvey Elliott,MF,23-018,ENG,1.2,0.0,0.0,0.0,0.0,4.02,0.0,0,0,0,2,0,0,3,0
+ENG-Premier League,2526,Aston Villa,Jamaldeen Jimoh,MF,19-202,ENG,0.1,0.0,0.0,0.0,0.0,0.0,0.0,0,0,0,1,0,0,0,0
+ENG-Premier League,2526,Aston Villa,Leon Bailey,MF,28-256,JAM,3.8,0.0,0.26,0.26,0.0,1.59,0.26,1,0,5,4,1,4,15,1
+ENG-Premier League,2526,Aston Villa,Tammy Abraham,FW,28-202,ENG,2.4,0.83,0.0,0.83,0.83,3.32,1.24,0,0,1,0,0,1,0,0
+ENG-Premier League,2526,Bournemouth,Alex Tóth,MF,20-181,HUN,0.9,0.0,0.0,0.0,0.0,1.1,0.0,1,0,1,2,2,0,3,0
+ENG-Premier League,2526,Bournemouth,Ben Gannon-Doak,MF,20-162,SCO,0.8,0.0,1.22,1.22,0.0,1.22,0.0,0,0,3,1,1,1,2,0
+ENG-Premier League,2526,Bournemouth,Ben Winterburn,MF,21-230,ENG,0.1,0.0,0.0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,0
+ENG-Premier League,2526,Bournemouth,Enes Ünal,FW,28-347,TUR,2.1,0.48,0.0,0.48,0.48,5.71,0.95,1,0,6,5,0,1,2,1
+ENG-Premier League,2526,Bournemouth,Hamed Junior Traorè,MF,26-065,CIV,0.2,0.0,5.29,5.29,0.0,0.0,0.0,0,0,0,0,0,0,1,0
+ENG-Premier League,2526,Bournemouth,Julio Soler,DF,21-065,ARG,0.4,0.0,0.0,0.0,0.0,0.0,0.0,0,0,2,2,0,0,2,0
+ENG-Premier League,2526,Bournemouth,Veljko Milosavljević,DF,18-298,SRB,4.1,0.0,0.0,0.0,0.0,0.24,0.0,0,0,0,0,4,4,0,0
+ENG-Premier League,2526,Brentford,Antoni Milambo,MF,21-019,NED,0.5,0.0,0.0,0.0,0.0,0.0,0.0,0,0,0,0,0,1,0,0
+ENG-Premier League,2526,Brentford,Ethan Pinnock,DF,32-328,JAM,3.5,0.0,0.0,0.0,0.0,0.28,0.28,1,0,0,2,5,5,0,0
+ENG-Premier League,2526,Brentford,Fabio Carvalho,MF,23-235,POR,1.1,0.88,0.0,0.88,0.88,1.76,0.88,0,0,0,0,0,2,5,0
+ENG-Premier League,2526,Brentford,Frank Onyeka,MF,28-111,NGA,1.0,0.0,0.98,0.98,0.0,0.0,0.0,0,0,3,3,0,0,0,0
+ENG-Premier League,2526,Brentford,Hákon Valdimarsson,GK,24-191,ISL,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,0
+ENG-Premier League,2526,Brentford,Myles Peart-Harris,MF,23-216,ENG,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,0,1,0,0,0,0,0
+ENG-Premier League,2526,Brentford,Reiss Nelson,"FW,MF",26-133,ENG,1.2,0.0,0.0,0.0,0.0,4.25,0.85,0,0,0,2,0,2,1,0
+ENG-Premier League,2526,Brentford,Romelle Donovan,FW,19-143,ENG,0.5,0.0,0.0,0.0,0.0,6.59,2.2,0,0,2,3,0,0,2,0
+ENG-Premier League,2526,Brighton,Charalampos Kostoulas,FW,18-327,GRE,3.5,0.57,0.29,0.86,0.57,4.59,1.72,2,0,7,7,1,6,5,2
+ENG-Premier League,2526,Brighton,Diego Coppola,DF,22-115,ITA,2.2,0.0,0.0,0.0,0.0,0.0,0.0,2,0,4,0,1,2,0,0
+ENG-Premier League,2526,Brighton,Harry Howell,MF,18-002,ENG,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,4,1
+ENG-Premier League,2526,Brighton,Joe Knight,MF,20-213,ENG,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,0
+ENG-Premier League,2526,Brighton,Matt O'Riley,MF,25-152,DEN,2.3,0.44,0.0,0.44,0.0,1.76,0.88,0,0,2,1,0,2,6,1
+ENG-Premier League,2526,Brighton,Nehemiah Oriola,MF,18-315,ENG,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,0
+ENG-Premier League,2526,Brighton,Solly March,MF,31-276,ENG,0.1,0.0,0.0,0.0,0.0,0.0,0.0,0,0,0,1,0,0,0,0
+ENG-Premier League,2526,Brighton,Stefanos Tzimas,FW,20-106,GRE,1.5,0.65,0.65,1.29,0.65,2.59,0.65,0,0,4,1,0,1,1,1
+ENG-Premier League,2526,Brighton,Tom Watson,MF,20-014,ENG,0.7,0.0,0.0,0.0,0.0,1.45,1.45,1,0,3,0,0,1,0,0
+ENG-Premier League,2526,Burnley,Ashley Barnes,"FW,MF",36-174,ENG,0.4,0.0,0.0,0.0,0.0,2.25,0.0,1,0,2,0,0,0,0,2
+ENG-Premier League,2526,Burnley,Jaydon Amauri Banel,"FW,MF",21-185,NED,0.1,0.0,0.0,0.0,0.0,0.0,0.0,0,0,0,1,0,0,0,0
+ENG-Premier League,2526,Burnley,Mike Trésor,"FW,MF",26-329,BEL,0.4,0.0,0.0,0.0,0.0,0.0,0.0,0,0,0,0,0,1,3,0
+ENG-Premier League,2526,Burnley,Oliver Sonne,DF,25-163,PER,1.9,0.53,0.0,0.53,0.53,1.6,0.53,0,0,4,0,1,1,5,0
+ENG-Premier League,2526,Chelsea,Dario Essugo,MF,21-039,POR,0.3,0.0,0.0,0.0,0.0,0.0,0.0,1,0,2,1,0,2,0,0
+ENG-Premier League,2526,Chelsea,Facundo Buonanotte,MF,21-120,ARG,0.5,0.0,0.0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,0
+ENG-Premier League,2526,Chelsea,Filip Jørgensen,GK,24-006,DEN,2.9,0.0,0.0,0.0,0.0,0.0,0.0,0,0,0,0,1,0,0,0
+ENG-Premier League,2526,Chelsea,Mamadou Sarr,DF,20-236,SEN,1.0,0.0,0.0,0.0,0.0,0.98,0.0,0,0,0,0,1,0,0,0
+ENG-Premier League,2526,Chelsea,Marc Guiu,FW,20-108,ESP,2.9,0.0,0.35,0.35,0.0,4.2,0.7,1,0,9,2,0,0,0,2
+ENG-Premier League,2526,Chelsea,Roméo Lavia,MF,22-106,BEL,3.6,0.0,0.0,0.0,0.0,0.55,0.0,0,0,7,7,5,4,1,0
+ENG-Premier League,2526,Chelsea,Tyrique George,FW,20-077,ENG,1.6,0.0,0.0,0.0,0.0,1.86,1.24,2,0,6,1,0,2,1,2
+ENG-Premier League,2526,Crystal Palace,Borna Sosa,"DF,MF",28-091,CRO,0.6,0.0,0.0,0.0,0.0,0.0,0.0,0,0,3,0,1,0,5,0
+ENG-Premier League,2526,Crystal Palace,Chadi Riad,DF,22-309,MAR,3.5,0.0,0.29,0.29,0.0,0.57,0.29,2,0,4,2,1,3,6,0
+ENG-Premier League,2526,Crystal Palace,Christantus Uche,FW,22-338,NGA,1.9,0.0,0.0,0.0,0.0,3.12,1.04,0,0,4,7,0,1,6,3
+ENG-Premier League,2526,Crystal Palace,Eberechi Eze,MF,27-297,ENG,0.9,0.0,0.0,0.0,0.0,6.51,2.17,0,0,2,1,0,1,4,0
+ENG-Premier League,2526,Crystal Palace,Eddie Nketiah,MF,26-327,ENG,4.7,0.42,0.0,0.42,0.42,3.18,1.27,2,0,7,7,2,6,0,3
+ENG-Premier League,2526,Crystal Palace,Evann Guessand,MF,24-295,CIV,3.3,0.3,0.3,0.6,0.3,0.9,0.3,0,0,4,8,2,2,1,0
+ENG-Premier League,2526,Crystal Palace,Joél Drakes-Thomas,MF,16-317,ENG,0.1,0.0,0.0,0.0,0.0,0.0,0.0,0,0,1,0,0,1,0,0
+ENG-Premier League,2526,Crystal Palace,Kaden Rodney,"DF,MF",21-197,ENG,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,0,1,0,0,0,0,0
+ENG-Premier League,2526,Crystal Palace,Odsonne Édouard,FW,28-096,FRA,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,0,0,1,0,1,0,0
+ENG-Premier League,2526,Crystal Palace,Romain Esse,MF,20-344,ENG,0.5,0.0,0.0,0.0,0.0,0.0,0.0,0,0,2,2,0,1,2,0
+ENG-Premier League,2526,Crystal Palace,Walter Benítez,GK,33-093,ARG,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,0
+ENG-Premier League,2526,Everton,Merlin Röhl,MF,23-291,GER,4.1,0.0,0.0,0.0,0.0,1.72,0.0,0,0,9,3,2,10,4,1
+ENG-Premier League,2526,Everton,Nathan Patterson,DF,24-188,SCO,2.7,0.0,0.0,0.0,0.0,0.37,0.37,0,0,2,2,2,4,6,1
+ENG-Premier League,2526,Everton,Séamus Coleman,DF,37-193,IRL,0.1,0.0,0.0,0.0,0.0,0.0,0.0,0,0,0,1,0,0,1,0
+ENG-Premier League,2526,Everton,Tyler Dibling,MF,20-041,ENG,4.0,0.0,0.0,0.0,0.0,1.01,0.0,2,0,11,11,6,3,7,0
+ENG-Premier League,2526,Everton,Tyrique George,MF,20-077,ENG,1.5,0.0,0.0,0.0,0.0,2.69,1.34,0,0,2,0,1,1,5,1
+ENG-Premier League,2526,Fulham,Adama Traoré,MF,30-087,ESP,3.0,0.0,0.0,0.0,0.0,1.64,0.33,0,0,6,8,0,1,15,3
+ENG-Premier League,2526,Fulham,Harrison Reed,MF,31-085,ENG,0.3,2.9,0.0,2.9,2.9,5.81,2.9,0,0,0,1,0,0,3,0
+ENG-Premier League,2526,Fulham,Jonah Kusi-Asare,FW,18-292,SWE,0.4,0.0,0.0,0.0,0.0,0.0,0.0,1,0,3,1,0,0,0,0
+ENG-Premier League,2526,Fulham,Oscar Bobb,MF,22-284,NOR,3.9,0.0,0.0,0.0,0.0,1.28,0.51,0,0,4,5,4,4,4,0
+ENG-Premier League,2526,Leeds United,Daniel James,FW,28-163,WAL,4.6,0.0,0.0,0.0,0.0,2.16,0.43,0,0,1,7,1,4,42,1
+ENG-Premier League,2526,Leeds United,Facundo Buonanotte,MF,21-120,ARG,0.3,0.0,0.0,0.0,0.0,3.46,0.0,1,0,1,0,1,0,0,0
+ENG-Premier League,2526,Leeds United,Jack Harrison,FW,29-153,ENG,3.0,0.0,0.0,0.0,0.0,2.01,0.67,0,0,1,4,4,2,17,0
+ENG-Premier League,2526,Leeds United,Joël Piroe,FW,26-263,SUR,2.5,0.0,0.0,0.0,0.0,4.38,0.8,0,0,3,0,1,1,4,1
+ENG-Premier League,2526,Leeds United,Sam Byram,"DF,MF",32-218,ENG,0.1,0.0,0.0,0.0,0.0,0.0,0.0,0,0,1,0,0,0,0,0
+ENG-Premier League,2526,Leeds United,Sebastiaan Bornauw,DF,27-031,BEL,3.4,0.0,0.0,0.0,0.0,0.0,0.0,1,0,5,0,5,2,1,0
+ENG-Premier League,2526,Leeds United,Wilfried Gnonto,FW,22-168,ITA,4.8,0.0,0.21,0.21,0.0,1.68,0.0,3,0,7,9,3,10,16,0
+ENG-Premier League,2526,Liverpool,Federico Chiesa,MF,28-179,ITA,3.3,0.61,0.3,0.91,0.61,4.86,1.22,3,0,9,5,4,5,14,2
+ENG-Premier League,2526,Liverpool,Freddie Woodman,GK,29-049,ENG,0.4,0.0,0.0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,0
+ENG-Premier League,2526,Liverpool,Harvey Elliott,"FW,MF",23-018,ENG,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,0
+ENG-Premier League,2526,Liverpool,Rio Ngumoha,MF,17-236,ENG,3.5,0.57,0.0,0.57,0.57,2.85,1.71,0,0,3,6,1,1,15,0
+ENG-Premier League,2526,Liverpool,Trey Nyoni,MF,18-296,ENG,0.2,0.0,0.0,0.0,0.0,5.63,0.0,0,0,0,0,0,0,0,1
+ENG-Premier League,2526,Liverpool,Wataru Endo,DF,33-072,JPN,1.9,0.0,0.51,0.51,0.0,0.51,0.0,1,0,2,3,0,3,3,0
+ENG-Premier League,2526,Manchester City,Divine Mukasa,MF,18-243,ENG,0.3,0.0,0.0,0.0,0.0,0.0,0.0,0,0,1,0,0,0,0,0
+ENG-Premier League,2526,Manchester City,James Trafford,GK,23-194,ENG,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0,0,0,1,0,1,0,0
+ENG-Premier League,2526,Manchester City,John Stones,DF,31-329,ENG,3.9,0.0,0.0,0.0,0.0,0.0,0.0,0,0,0,0,2,0,4,0
+ENG-Premier League,2526,Manchester City,Mateo Kovačić,MF,31-351,CRO,0.2,0.0,0.0,0.0,0.0,0.0,0.0,0,0,0,2,0,0,0,0
+ENG-Premier League,2526,Manchester City,Max Alleyne,DF,20-275,ENG,1.5,0.0,0.0,0.0,0.0,1.33,0.67,0,0,0,0,3,3,0,0
+ENG-Premier League,2526,Manchester City,Rico Lewis,DF,21-152,ENG,3.5,0.0,0.28,0.28,0.0,0.57,0.0,1,0,4,7,7,4,2,0
+ENG-Premier League,2526,Manchester Utd,Bendito Mantato,MF,18-087,ENG,0.2,0.0,0.0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,1,0
+ENG-Premier League,2526,Manchester Utd,Jack Fletcher,MF,19-034,ENG,1.2,0.0,0.0,0.0,0.0,0.83,0.0,0,0,2,1,1,1,0,0
+ENG-Premier League,2526,Manchester Utd,Shea Lacey,FW,19-008,ENG,0.2,0.0,0.0,0.0,0.0,19.29,6.43,0,0,0,0,0,0,0,0
+ENG-Premier League,2526,Manchester Utd,Tyler Fletcher,MF,19-034,SCO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,0
+ENG-Premier League,2526,Manchester Utd,Tyler Fredricson,DF,21-058,ENG,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,0
+ENG-Premier League,2526,Manchester Utd,Tyrell Malacia,DF,26-248,NED,0.1,0.0,0.0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,0
+ENG-Premier League,2526,Newcastle United,Alex Murphy,DF,21-301,IRL,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,0
+ENG-Premier League,2526,Newcastle United,Emil Krafth,DF,31-263,SWE,0.5,0.0,0.0,0.0,0.0,0.0,0.0,0,0,1,0,0,0,1,0
+ENG-Premier League,2526,Newcastle United,Jamaal Lascelles,DF,32-162,ENG,0.2,0.0,0.0,0.0,0.0,4.29,0.0,0,0,0,0,0,0,0,0
+ENG-Premier League,2526,Newcastle United,Yoane Wissa,FW,29-231,COD,4.8,0.21,0.0,0.21,0.21,2.29,1.04,1,0,4,1,0,3,1,4
+ENG-Premier League,2526,Nottingham Forest,Angus Gunn,GK,30-090,SCO,0.5,0.0,0.0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,0
+ENG-Premier League,2526,Nottingham Forest,Arnaud Kalimuendo,FW,24-092,FRA,1.1,0.0,0.0,0.0,0.0,3.75,0.94,0,0,2,0,0,1,2,1
+ENG-Premier League,2526,Nottingham Forest,Dilane Bakwa,MF,23-239,FRA,4.3,0.0,0.23,0.23,0.0,1.85,0.69,1,0,9,9,0,2,30,0
+ENG-Premier League,2526,Nottingham Forest,Douglas Luiz,MF,27-348,BRA,3.5,0.0,0.0,0.0,0.0,1.43,0.29,2,0,4,5,7,3,15,0
+ENG-Premier League,2526,Nottingham Forest,Jair Cunha,DF,21-046,BRA,2.9,0.0,0.0,0.0,0.0,0.68,0.0,0,0,0,2,3,3,0,0
+ENG-Premier League,2526,Nottingham Forest,James Mcatee,MF,23-186,ENG,2.0,0.0,0.0,0.0,0.0,0.5,0.0,1,0,4,3,1,3,8,1
+ENG-Premier League,2526,Nottingham Forest,John,GK,30-068,BRA,4.9,0.0,0.0,0.0,0.0,0.0,0.0,1,0,0,0,0,0,0,0
+ENG-Premier League,2526,Nottingham Forest,Jota Silva,FW,26-264,POR,0.1,0.0,0.0,0.0,0.0,0.0,0.0,0,0,0,1,0,1,1,0
+ENG-Premier League,2526,Nottingham Forest,Lorenzo Lucca,FW,25-224,ITA,1.3,0.74,0.0,0.74,0.74,2.23,0.74,0,0,1,2,1,0,0,1
+ENG-Premier League,2526,Nottingham Forest,Luca Netz,"DF,MF",22-342,GER,0.6,0.0,0.0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,2,0
+ENG-Premier League,2526,Nottingham Forest,Oleksandr Zinchenko,DF,29-128,UKR,3.9,0.0,0.0,0.0,0.0,1.02,0.51,0,0,1,2,2,6,18,1
+ENG-Premier League,2526,Nottingham Forest,Ryan Yates,MF,28-152,ENG,4.8,0.0,0.42,0.42,0.0,1.04,0.21,1,0,8,9,6,8,4,0
+ENG-Premier League,2526,Nottingham Forest,Stefan Ortega,GK,33-167,GER,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,0
+ENG-Premier League,2526,Nottingham Forest,Taiwo Awoniyi,FW,28-253,NGA,3.1,0.65,0.0,0.65,0.65,3.23,1.61,1,0,7,3,1,1,1,3
+ENG-Premier League,2526,Nottingham Forest,Zach Abbott,DF,19-344,ENG,1.3,0.0,0.0,0.0,0.0,0.0,0.0,0,0,2,1,2,2,3,0
+ENG-Premier League,2526,Sunderland,Arthur Masuaku,DF,32-166,COD,1.4,0.0,0.0,0.0,0.0,0.71,0.0,1,0,3,0,2,2,8,0
+ENG-Premier League,2526,Sunderland,Dan Neil,MF,24-130,ENG,0.2,0.0,0.0,0.0,0.0,0.0,0.0,0,0,0,1,1,0,0,0
+ENG-Premier League,2526,Sunderland,Dennis Cirkin,DF,24-016,LVA,3.4,0.0,0.0,0.0,0.0,0.3,0.0,1,0,3,2,5,5,3,0
+ENG-Premier League,2526,Sunderland,Jenson Seelt,DF,22-334,NED,1.5,0.0,0.0,0.0,0.0,0.0,0.0,0,0,1,1,0,0,1,0
+ENG-Premier League,2526,Sunderland,Jocelin Ta Bi,MF,21-072,CIV,0.4,0.0,0.0,0.0,0.0,0.0,0.0,0,0,0,1,0,0,5,0
+ENG-Premier League,2526,Sunderland,Luke O'Nien,DF,31-152,ENG,4.6,0.0,0.0,0.0,0.0,0.22,0.0,1,1,5,6,5,4,7,0
+ENG-Premier League,2526,Sunderland,Marc Guiu,FW,20-108,ESP,0.2,0.0,0.0,0.0,0.0,6.0,0.0,0,0,0,0,0,0,0,0
+ENG-Premier League,2526,Sunderland,Melker Ellborg,GK,22-335,SWE,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0,0,0,1,0,0,0,0
+ENG-Premier League,2526,Sunderland,Nilson Angulo,MF,22-307,ECU,2.8,0.0,0.0,0.0,0.0,1.05,0.7,0,0,7,2,2,5,7,1
+ENG-Premier League,2526,Sunderland,Patrick Roberts,"FW,MF",29-076,ENG,0.3,0.0,0.0,0.0,0.0,3.21,0.0,0,0,0,0,0,0,0,0
+ENG-Premier League,2526,Sunderland,Romaine Mundle,MF,22-363,ENG,4.6,0.0,0.0,0.0,0.0,1.53,0.44,1,0,7,8,1,4,11,0
+ENG-Premier League,2526,Tottenham Hotspur,Antonín Kinský,GK,23-040,CZE,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0,0,0,1,0,0,0,0
+ENG-Premier League,2526,Tottenham Hotspur,Ben Davies,DF,32-363,WAL,1.5,0.66,0.0,0.66,0.66,1.31,1.31,1,0,2,0,1,4,3,0
+ENG-Premier League,2526,Tottenham Hotspur,Callum Olusesi,MF,19-095,ENG,0.2,0.0,0.0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,0
+ENG-Premier League,2526,Tottenham Hotspur,Dane Scarlett,FW,22-029,ENG,0.1,0.0,0.0,0.0,0.0,0.0,0.0,0,0,1,0,0,0,0,0
+ENG-Premier League,2526,Tottenham Hotspur,James Rowswell,DF,19-283,ENG,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,0
+ENG-Premier League,2526,Tottenham Hotspur,Jun'ai Byfield,DF,17-137,ENG,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,0
+ENG-Premier League,2526,Tottenham Hotspur,Souza,MF,19-310,BRA,1.6,0.0,0.0,0.0,0.0,0.62,0.62,1,0,3,2,2,0,3,0
+ENG-Premier League,2526,West Ham United,Adama Traoré,"FW,MF",30-087,ESP,1.2,0.0,0.0,0.0,0.0,1.73,0.0,1,0,1,0,0,0,8,2
+ENG-Premier League,2526,West Ham United,Andy Irving,MF,25-344,SCO,1.8,0.0,0.0,0.0,0.0,0.0,0.0,0,0,1,0,1,4,12,0
+ENG-Premier League,2526,West Ham United,Callum Marshall,FW,21-145,NIR,0.7,0.0,0.0,0.0,0.0,1.5,0.0,0,0,0,0,2,0,0,1
+ENG-Premier League,2526,West Ham United,Ezra Mayers,DF,19-096,BRB,1.3,0.0,0.0,0.0,0.0,0.77,0.0,0,0,0,0,1,0,3,0
+ENG-Premier League,2526,West Ham United,George Earthy,MF,21-229,ENG,0.1,0.0,0.0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,0
+ENG-Premier League,2526,West Ham United,Guido Rodríguez,MF,32-010,ARG,2.0,0.0,0.0,0.0,0.0,0.5,0.0,1,0,2,4,2,0,2,0
+ENG-Premier League,2526,West Ham United,Igor,DF,28-074,BRA,1.2,0.0,0.0,0.0,0.0,0.0,0.0,0,0,1,0,1,0,0,0
+ENG-Premier League,2526,West Ham United,James Ward-Prowse,MF,31-172,ENG,4.6,0.0,0.0,0.0,0.0,0.44,0.0,0,0,4,2,6,2,22,0
+ENG-Premier League,2526,West Ham United,Luis Guilherme,FW,20-072,BRA,1.4,0.0,0.0,0.0,0.0,0.72,0.0,0,0,0,0,0,1,0,0
+ENG-Premier League,2526,West Ham United,Mohamadou Kanté,MF,20-214,FRA,0.5,0.0,0.0,0.0,0.0,4.09,0.0,1,0,1,0,0,4,0,0
+ENG-Premier League,2526,West Ham United,Nayef Aguerd,DF,30-023,MAR,2.0,0.0,0.0,0.0,0.0,1.0,0.0,0,0,0,1,1,0,2,0
+ENG-Premier League,2526,West Ham United,Niclas Füllkrug,FW,33-072,GER,4.5,0.0,0.0,0.0,0.0,1.98,0.66,0,0,11,1,2,1,0,2
+ENG-Premier League,2526,Wolves,Angel Gomes,"MF,FW",25-234,ENG,4.2,0.0,0.0,0.0,0.0,1.18,0.47,1,0,6,8,1,4,9,0
+ENG-Premier League,2526,Wolves,Daniel Bentley,GK,32-283,ENG,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,0
+ENG-Premier League,2526,Wolves,Fer López,MF,21-333,ESP,2.6,0.0,0.38,0.38,0.0,1.91,0.38,1,0,6,4,0,1,4,0
+ENG-Premier League,2526,Wolves,Ki-Jana Hoever,"MF,DF",24-094,NED,4.7,0.0,0.0,0.0,0.0,0.21,0.21,0,0,3,3,5,11,22,1
+ENG-Premier League,2526,Wolves,Pedro Lima,DF,19-295,BRA,0.5,0.0,0.0,0.0,0.0,1.84,0.0,0,0,3,0,1,0,1,0
+ENG-Premier League,2526,Wolves,Sasa Kalajdzic,"FW,MF",28-289,AUT,0.2,0.0,0.0,0.0,0.0,0.0,0.0,0,0,0,0,1,0,0,0
+ENG-Premier League,2526,Wolves,Tawanda Chirewa,MF,22-192,ZIM,0.3,0.0,0.0,0.0,0.0,0.0,0.0,0,0,3,1,0,0,0,0
+ENG-Premier League,2526,Wolves,Tom Edozie,MF,19-339,ENG,0.1,6.92,0.0,6.92,6.92,13.85,6.92,0,0,0,0,0,0,0,0
